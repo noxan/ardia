@@ -166,6 +166,9 @@ class DevelopmentWebViewEngine(
     }
 
     fun hostStopped() {
+        if (BackgroundProbe.startsServiceOnLeave) BackgroundProbe.startService(appContext, "leave")
+        android.util.Log.i(BackgroundProbe.TAG, "hostStopped keep=${BackgroundProbe.keepsPagesRunning}")
+        if (BackgroundProbe.keepsPagesRunning) return
         webViewLifecycle.leaveFront()
     }
 
