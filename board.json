@@ -1,0 +1,5434 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-02T07:34:54.801Z",
+ "defaultBranch": "main",
+ "mainSha": "a503eb1ea77ae95cd088ee0ba2e1a541f08d5154",
+ "autoMergeAllowed": false,
+ "prs": [
+  {
+   "number": 6110,
+   "title": "GPUI: open release notes after an app update and track real bundle version",
+   "url": "https://github.com/ardia-browser/ardia/pull/6110",
+   "author": "mantrakp04",
+   "branch": "t3/gpui-release-notes-update",
+   "head": "25da665381533fe4d130d03a686af9f4b1ab9329",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:34:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "On hold: remove the `hold` label to land",
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Running: Checks / repository, vouch and stale tests, GPUI / GPUI Clippy (Ubuntu), GPUI / GPUI Clippy (macOS), GPUI / GPUI Ubuntu (state), GPUI / GPUI Ubuntu (support), GPUI / GPUI Ubuntu (ui), GPUI / GPUI attached (Linux x64), GPUI / GPUI attached (Windows x64), GPUI / GPUI crates (Linux x64), GPUI / GPUI crates (Windows x64), GPUI / GPUI lint (Linux x64), GPUI / GPUI lint (Windows x64), GPUI / GPUI macOS (app-integration-1), GPUI / GPUI macOS (app-integration-2), GPUI / GPUI macOS (app-integration-3), GPUI / GPUI macOS (app-race-1), GPUI / GPUI macOS (app-race-2), GPUI / GPUI macOS (app-race-3), GPUI / GPUI macOS (app-race-4), GPUI / GPUI macOS (app-unit), GPUI / GPUI macOS (attached), GPUI / GPUI macOS (docs), GPUI / GPUI macOS (support-native), GPUI / GPUI macOS (ui-native), GPUI / GPUI macOS (visual), Greptile Review"
+   ],
+   "threads": 3,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "hold"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6125,
+   "title": "Prune unused Chromium engine patches",
+   "url": "https://github.com/ardia-browser/ardia/pull/6125",
+   "author": "mantrakp04",
+   "branch": "t3/engine-patch-cleanup-batch1",
+   "head": "e155458ccfd0bc5473c2b0a09224d79c1f4a27f2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:33:40Z",
+   "gate": "failure",
+   "gateReasons": [
+    "On hold: remove the `hold` label to land",
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Running: CodeRabbit, GPUI / GPUI Ubuntu (ui), GPUI / GPUI attached (Windows x64), GPUI / GPUI crates (Linux x64), GPUI / GPUI crates (Windows x64), GPUI / GPUI lint (Windows x64), GPUI / GPUI macOS (app-integration-2), GPUI / GPUI macOS (app-integration-3), GPUI / GPUI macOS (app-race-4), GPUI / GPUI macOS (app-unit), GPUI / GPUI macOS (attached), GPUI / GPUI macOS (ui-native), GPUI / GPUI macOS (visual), Linux engine fixtures / Linux engine fixtures"
+   ],
+   "threads": 1,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "hold"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5743,
+   "title": "iPhone: fill the Mac's synced passwords through AutoFill (a sealed index, one key, and the ArdiaAutoFill extension)",
+   "url": "https://github.com/ardia-browser/ardia/pull/5743",
+   "author": "shivamhwp",
+   "branch": "t3/iphone-password-autofill",
+   "head": "074ec3b59127942ed8cabb398f620ce2505b6af7",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:30:42Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Running: Android / app",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5660,
+   "title": "GPUI: a link Peek that lands on uBO's blocked page goes behind without taking the selection",
+   "url": "https://github.com/ardia-browser/ardia/pull/5660",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5350",
+   "head": "58f51c12b8b126a057cf2e7cc14b6cc249fc1f12",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:29:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Running: GPUI / GPUI attached (Windows x64), GPUI / GPUI crates (Windows x64), GPUI / GPUI macOS (docs), GPUI / GPUI macOS (visual)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6136,
+   "title": "corex-test gives every test task the filters, and fails a filter that matches no test",
+   "url": "https://github.com/ardia-browser/ardia/pull/6136",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5850",
+   "head": "2cffdb7c926a4087e24a5ad44ce512eb00c09874",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:28:07Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5889,
+   "title": "Android: keep page audio playing in the background with a media playback service",
+   "url": "https://github.com/ardia-browser/ardia/pull/5889",
+   "author": "shivamhwp",
+   "branch": "t3/fix-5727-bg-audio",
+   "head": "f5af230b4292b1dfbc58a2f099371137c29f3b12",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:25:50Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5716,
+   "title": "GPUI Linux/Windows: Ardia's own notifications reach the desktop",
+   "url": "https://github.com/ardia-browser/ardia/pull/5716",
+   "author": "mantrakp04",
+   "branch": "t3/gpui-platform-notify",
+   "head": "3629da2154a3988dacfdcd9a6f39a6e99b9a12dc",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:24:18Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: GPUI / GPUI macOS (app-unit)",
+    "Running: GPUI / GPUI attached (Windows x64), GPUI / GPUI crates (Windows x64)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5771,
+   "title": "Android: fill the desktop's synced passwords in Ardia's own tabs",
+   "url": "https://github.com/ardia-browser/ardia/pull/5771",
+   "author": "shivamhwp",
+   "branch": "t3/android-password-autofill",
+   "head": "e0ceb495168c5c09bf117386759e08a3a7316c6e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:21:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5721,
+   "title": "GPUI: drop targets under an overlay ignore a drag that is over the overlay",
+   "url": "https://github.com/ardia-browser/ardia/pull/5721",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5379",
+   "head": "6e5d46c86bebc8417c6c3db0bd1aed76acf1206f",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:20:08Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Running: GPUI / GPUI crates (Windows x64)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6111,
+   "title": "GPUI: recover unmaterialized tabs on reload and soften active glass tile ring",
+   "url": "https://github.com/ardia-browser/ardia/pull/6111",
+   "author": "mantrakp04",
+   "branch": "t3/fix-profile-placeholder-tile-border",
+   "head": "9063c53a374b40f15b215ad30ffb7a775bfb8748",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:19:32Z",
+   "gate": "failure",
+   "gateReasons": [
+    "On hold: remove the `hold` label to land",
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "hold"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6134,
+   "title": "Conventions check: the 600-line native cap counts Android's Kotlin and Java",
+   "url": "https://github.com/ardia-browser/ardia/pull/6134",
+   "author": "shivamhwp",
+   "branch": "fix/kotlin-size-rule",
+   "head": "739c1de874376e4fbe96adb04fb75d7733e237c5",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:19:29Z",
+   "gate": "failure",
+   "gateReasons": [
+    "On hold: remove the `hold` label to land",
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "hold"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5049,
+   "title": "corex-test: give each --device-run its own output file",
+   "url": "https://github.com/ardia-browser/ardia/pull/5049",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5028",
+   "head": "d4a2e53cea18b2d5bddf0798250f4500d875847b",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:19:17Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5841,
+   "title": "GPUI sidebar: tile icons stay smooth on a 1x display",
+   "url": "https://github.com/ardia-browser/ardia/pull/5841",
+   "author": "maciekzygmunt",
+   "branch": "pinned-tab-icon-crispness",
+   "head": "138efaa5de6e2788deaf33bfcc2939d52cfb6e59",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:16:27Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4730,
+   "title": "Mouse gestures like Edge's: hold the right button over a page and draw",
+   "url": "https://github.com/ardia-browser/ardia/pull/4730",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4626",
+   "head": "1544c51c492969a0cde02f4c180517d8ace97c65",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:16:04Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Running: GPUI / GPUI crates (Windows x64)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6102,
+   "title": "GPUI bookmarks: fix non-quiescing Chromium sync loop and offload large tree work",
+   "url": "https://github.com/ardia-browser/ardia/pull/6102",
+   "author": "mantrakp04",
+   "branch": "t3/fix-bookmark-sync-loop",
+   "head": "5350187f714b5ec67c14c031604794f0c67185ba",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:13:56Z",
+   "gate": "failure",
+   "gateReasons": [
+    "On hold: remove the `hold` label to land",
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Running: GPUI / GPUI crates (Windows x64)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "hold"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5746,
+   "title": "Sidebar: a pinned group dragged under the tab list leaves the pinned rows",
+   "url": "https://github.com/ardia-browser/ardia/pull/5746",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5380",
+   "head": "a46280bfd524420c350685fb759838c29eef49e3",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:12:44Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6064,
+   "title": "Phone: the failure screen goes away once the page behind it has loaded",
+   "url": "https://github.com/ardia-browser/ardia/pull/6064",
+   "author": "Pruthvirajcodes",
+   "branch": "phone-failure-screen-stuck",
+   "head": "a0197e77ca7f0165a9c78a4adbd7bc0f367fbef1",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:09:00Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5835,
+   "title": "Phone: the waiting search panel shows only cached site icons and fetches none while search is closed",
+   "url": "https://github.com/ardia-browser/ardia/pull/5835",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5488",
+   "head": "4d141a54624d10523ef93763090826e528e6f249",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:08:27Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4786,
+   "title": "Engines: a page-made tab's opener answer counts only for the page that gave it",
+   "url": "https://github.com/ardia-browser/ardia/pull/4786",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4770",
+   "head": "36e278c43bb8e1bdd10d5e2a7411d7c3fd106793",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-02T07:08:07Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Draft: mark it ready for review",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4570,
+   "title": "Split View: a split pane without a toolbar gets a Split View handle on hover (GPUI)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4570",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4558",
+   "head": "21cbf1857917ee6578d9412c83c13d90a7408a7d",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:07:08Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4612,
+   "title": "New Tab menu: New Empty Tab keeps a blank tab open when New Tab opens the command bar",
+   "url": "https://github.com/ardia-browser/ardia/pull/4612",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4552",
+   "head": "91327735ea44597cbdc745ee5885f3e31acb84f0",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:06:57Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: GPUI / GPUI macOS (app-unit)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6034,
+   "title": "Phone: a Match Bar to Page switch keeps the bar light or dark with the app",
+   "url": "https://github.com/ardia-browser/ardia/pull/6034",
+   "author": "shivamhwp",
+   "branch": "t3/bar-follows-app-6020",
+   "head": "fd7a3e8b903d42c86ffd4dbb74fd008628aefdc4",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:06:12Z",
+   "gate": "pending",
+   "gateReasons": [
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "enhancement",
+    "vouch:trusted",
+    "android",
+    "ios",
+    "land"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6084,
+   "title": "Add deterministic GPUI lifecycle, window, and engine catchers",
+   "url": "https://github.com/ardia-browser/ardia/pull/6084",
+   "author": "mantrakp04",
+   "branch": "test/gpui-chaos-catchers",
+   "head": "a843260fc7f85c88f3b8cc6aee3d1c6220bd6204",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:06:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "On hold: remove the `hold` label to land"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "hold",
+    "land"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5772,
+   "title": "GPUI bookmark dialog: hangs under the sidebar field, docked and floating",
+   "url": "https://github.com/ardia-browser/ardia/pull/5772",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5399",
+   "head": "45e739699ce48881608cabbedaf414d4fa9337df",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:03:56Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4715,
+   "title": "Mac: in full screen the sidebar's profile name stays centred as the sidebar resizes",
+   "url": "https://github.com/ardia-browser/ardia/pull/4715",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4680",
+   "head": "9d1457ce36ca0116edc25cccfb75dc8c51806d30",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T07:03:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4733,
+   "title": "Bookmarks: a click while a Top App is shown opens the bookmark in a new tab, as in Dia",
+   "url": "https://github.com/ardia-browser/ardia/pull/4733",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4630",
+   "head": "6b11cfa31b9f8f885f44ab63b0694594cad36fa2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:52:04Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5766,
+   "title": "Android: offer sync with the Mac in release builds",
+   "url": "https://github.com/ardia-browser/ardia/pull/5766",
+   "author": "shivamhwp",
+   "branch": "t3/android-sync-release",
+   "head": "09257c9ddfd108bfe50ea2339a736068fcde87b6",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:46:51Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4898,
+   "title": "Saved folder icons and colors go when their bookmark folder is deleted (GPUI)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4898",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4887",
+   "head": "76366000d459d5e4763d1fbd1e35e0d48a4f5790",
+   "base": "issue-watch/4881",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:44:16Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5785,
+   "title": "Sidebar: a small wiggle below a pinned row no longer drops it into the pinned group under it",
+   "url": "https://github.com/ardia-browser/ardia/pull/5785",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5474",
+   "head": "060e8cb35c2e1f17c5e084a19bed1c07f534cf83",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:37:18Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4877,
+   "title": "Next Tab and Previous Tab step through every tab again, unloaded or asleep",
+   "url": "https://github.com/ardia-browser/ardia/pull/4877",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4875",
+   "head": "157095ecd13b930162ffa01afc4ce3eea45be169",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:36:57Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5685,
+   "title": "GPUI sidebar: a slot outside both groups on the upper half of the second group's header",
+   "url": "https://github.com/ardia-browser/ardia/pull/5685",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5367",
+   "head": "32626a5112ff37ec54de40146e96d41c832cd587",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:20:01Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4662,
+   "title": "App Icon: Classic, the previous Ardia logo, as a choice",
+   "url": "https://github.com/ardia-browser/ardia/pull/4662",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4624",
+   "head": "00bbf6d0e4281e4474ddee3bd7467c6ae8b8beb4",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:16:28Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5887,
+   "title": "GPUI WebKit: the page-sampled tab tint (header or background) reaches the tab again",
+   "url": "https://github.com/ardia-browser/ardia/pull/5887",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5576",
+   "head": "3bdf75e7572878acbd1c26865a4d5f74b304cbcc",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:11:50Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4888,
+   "title": "Folders moved to the bookmarks bar keep their icon and color when added back to the sidebar (GPUI)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4888",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4881",
+   "head": "cea91ac5d08ce52c03209d55dc6ae5565f1eb3b7",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:11:44Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4823,
+   "title": "GPUI app icon: a pick made under Tinted or Clear still replaces your Finder icon once the style returns",
+   "url": "https://github.com/ardia-browser/ardia/pull/4823",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4821",
+   "head": "de27d7576cb84fa36cbb4cc25caa1d325926afa7",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:09:12Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4250,
+   "title": "TypeScript: enable seven browser compiler checks",
+   "url": "https://github.com/ardia-browser/ardia/pull/4250",
+   "author": "Neved4",
+   "branch": "ts-checks",
+   "head": "4964b94bc67f5b0aea8c76d3bc04b4e24e9de92a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:08:18Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6122,
+   "title": "Talk to Me: decomposed accents count as Latin, and en-US counts as English",
+   "url": "https://github.com/ardia-browser/ardia/pull/6122",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5851",
+   "head": "1ebd6e1a5f9ce09f300e8e7c87513f9b860ae15d",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T06:00:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4615,
+   "title": "Control socket: sync.addRemoteProfile and sync.removeRemoteProfile add or remove a profile from your other devices",
+   "url": "https://github.com/ardia-browser/ardia/pull/4615",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4577",
+   "head": "326b5a9d7bd8845335778a3756203192a30478ba",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T05:43:52Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5863,
+   "title": "GPUI sidebar footer: profile dots stay clear of the icon-only Update button",
+   "url": "https://github.com/ardia-browser/ardia/pull/5863",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5557",
+   "head": "cce0266b468915576491b91c16f7f03b9911552b",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T05:43:10Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4997,
+   "title": "GPUI control socket: logpoints end when their tab's inspection session closes",
+   "url": "https://github.com/ardia-browser/ardia/pull/4997",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4967",
+   "head": "a94f45965b37f28df6a7e677716765fe3a9b7d89",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T05:22:47Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5796,
+   "title": "GPUI sidebar: the pinned-end drop gap opens above a trailing Live Folder, where the tab lands",
+   "url": "https://github.com/ardia-browser/ardia/pull/5796",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5487",
+   "head": "c5172a9f59977b26718f1badbbc3c19bc32de554",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T05:21:24Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5012,
+   "title": "GPUI control socket: a whole number written as 1.0 reads as 1 in every handler",
+   "url": "https://github.com/ardia-browser/ardia/pull/5012",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4969",
+   "head": "7c6c38e5619806431d0ece5a3e38696eb09a1ef8",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T05:14:44Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6115,
+   "title": "Prebuilt engine rows: mac-arm64 d5896c1c0164 (current main), linux-x64 61253d3974f9, Windows e744c9c2e8a9",
+   "url": "https://github.com/ardia-browser/ardia/pull/6115",
+   "author": "shivamhwp",
+   "branch": "engine-tables/46802854975-1",
+   "head": "8758b23ea8987c4fcabc9fdba257219a207818dd",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T05:07:35Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5965,
+   "title": "GPUI quit: a quit question closes when its quit ends",
+   "url": "https://github.com/ardia-browser/ardia/pull/5965",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5602",
+   "head": "69580884936c75741dfd2fc54fd94f6bd39354cf",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T04:54:36Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6109,
+   "title": "feat: Settings: Command-clicked links can open in front",
+   "url": "https://github.com/ardia-browser/ardia/pull/6109",
+   "author": "mvanhorn",
+   "branch": "fix/command-click-opens-links-in-front",
+   "head": "b43d7c72a043d097b4a078e8d8fc0e8caf30d454",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-02T04:37:04Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linked issue / linked-issue",
+    "Draft: mark it ready for review",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5612,
+   "title": "GPUI macOS: a closed window runs no frame callback from a queued tick",
+   "url": "https://github.com/ardia-browser/ardia/pull/5612",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5315",
+   "head": "cfc5c66a0c9c9636fe569f99e3bed93392db9127",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T04:28:56Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6094,
+   "title": "Bookmarks and folders added in the app survive a relaunch: new ids are UUIDs Chromium accepts",
+   "url": "https://github.com/ardia-browser/ardia/pull/6094",
+   "author": "shivamhwp",
+   "branch": "issue-watch/6085",
+   "head": "3b2a9649f60cc1237ecda20d5cb82a75e408360d",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T04:20:55Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6026,
+   "title": "Android: the bar answers after Material You is turned off",
+   "url": "https://github.com/ardia-browser/ardia/pull/6026",
+   "author": "shivamhwp",
+   "branch": "t3/android-bar-after-material-6018",
+   "head": "f6b33010479748074dc2dfe599c46d8bc3380ccf",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T03:49:31Z",
+   "gate": "pending",
+   "gateReasons": [
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "bug",
+    "vouch:trusted",
+    "android",
+    "land"
+   ],
+   "stalled": [
+    "Still waiting: Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ]
+  },
+  {
+   "number": 6063,
+   "title": "Android: a download served with filename*= is saved under that name",
+   "url": "https://github.com/ardia-browser/ardia/pull/6063",
+   "author": "Pruthvirajcodes",
+   "branch": "android-download-extended-name",
+   "head": "4fe5a34dee82083de9f8f2cab845f974b2f10eac",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T03:22:05Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6062,
+   "title": "Android: a page that failed to load is not saved to history, so a mistyped address stops coming back as a suggestion",
+   "url": "https://github.com/ardia-browser/ardia/pull/6062",
+   "author": "Pruthvirajcodes",
+   "branch": "phone-failed-visits",
+   "head": "5765545eb08c109ae682ab90a026421caa1d2fab",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T03:22:04Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6060,
+   "title": "Phone: Close All Tabs in Incognito closes only the Incognito tabs, and its confirmation counts every tab it closes",
+   "url": "https://github.com/ardia-browser/ardia/pull/6060",
+   "author": "Pruthvirajcodes",
+   "branch": "phone-incognito-close-all",
+   "head": "01b5107acab66d248ab9d4736ae9405b1e4517bc",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T03:22:02Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6061,
+   "title": "Phone: a link from another app closes History, Bookmarks and Downloads, so the page it opens is in view",
+   "url": "https://github.com/ardia-browser/ardia/pull/6061",
+   "author": "Pruthvirajcodes",
+   "branch": "phone-link-over-library",
+   "head": "7664ec98a7296e4a83f1d4a982694144b01415aa",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T03:21:46Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6044,
+   "title": "Android: hold system splash screen until first React UI frame",
+   "url": "https://github.com/ardia-browser/ardia/pull/6044",
+   "author": "sai0x20charan",
+   "branch": "fix/android-splash-screen",
+   "head": "90c4e99483feef2cde278b3891121e73d367414b",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T02:54:13Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "run-ci"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5954,
+   "title": "Push guard: count a CI run against the base it was measured on",
+   "url": "https://github.com/ardia-browser/ardia/pull/5954",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5696",
+   "head": "6ec9c50c1e543e370cb2c18ac7ebbcf40042e36d",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T02:49:35Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4894,
+   "title": "Mac: an app link that opens a new tab asks to open the app instead of leaving a blank tab",
+   "url": "https://github.com/ardia-browser/ardia/pull/4894",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4885",
+   "head": "1a84dc9702f42d4589dbdf94c60a2f5f53f72349",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T02:30:40Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5715,
+   "title": "iPhone: passkeys in pages through the browser passkey entitlement",
+   "url": "https://github.com/ardia-browser/ardia/pull/5715",
+   "author": "shivamhwp",
+   "branch": "t3/iphone-passkeys",
+   "head": "ea56d712bc66b7620440e04746d17ea5ba091986",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T02:25:50Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5847,
+   "title": "Create a Profile: drop the share description that hid the sharing switch",
+   "url": "https://github.com/ardia-browser/ardia/pull/5847",
+   "author": "AdamEXu",
+   "branch": "fix/create-profile-share-switch",
+   "head": "c5e9972a64fc7e55fb95b1964314e0ba1d88eeb0",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T02:19:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Conventions (no jobs ran), GPUI (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6033,
+   "title": "feat: Sidebar: open 2 or 3 selected tabs together in Split View",
+   "url": "https://github.com/ardia-browser/ardia/pull/6033",
+   "author": "mvanhorn",
+   "branch": "fix/open-selected-tabs-in-split-view",
+   "head": "2baa9e4c52f9dbe58a16840be26729ea8d2f8c3e",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-02T01:23:17Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linked issue / linked-issue",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6090,
+   "title": "Boundary test skips Rust modules that only tests compile, so apps/browser PRs pass again",
+   "url": "https://github.com/ardia-browser/ardia/pull/6090",
+   "author": "shivamhwp",
+   "branch": "fix/boundaries-test-only-rust-modules",
+   "head": "0c91b631bac9d0aff255652b33640380ef56a7d2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T00:31:33Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5761,
+   "title": "Ratchet test: a killed, unreaped lane counts as gone",
+   "url": "https://github.com/ardia-browser/ardia/pull/5761",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5428",
+   "head": "e3ac921741a30710811235109392761b53ddb9d0",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-02T00:22:01Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / browser tests, share 3 of 6",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3591,
+   "title": "Sidebar: ⌘S shows the sidebar as fast as it hides it",
+   "url": "https://github.com/ardia-browser/ardia/pull/3591",
+   "author": "daniel-inderos",
+   "branch": "fix/sidebar-show-speed",
+   "head": "aee7ff69333ff1685a940ef75edf3435b92b5e70",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T23:37:13Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: bug-fix-only",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 900,
+   "title": "Reduce scroll jank from stacked window backdrops",
+   "url": "https://github.com/ardia-browser/ardia/pull/900",
+   "author": "scutifer",
+   "branch": "fix/single-window-backdrop",
+   "head": "f4abb2b2fe1b7851f5683e2de94ea68c257b590e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:44:17Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Mac (no jobs ran), Windows (no jobs ran), iOS (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:unvouched",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 1621,
+   "title": "Endpoint Verification can read the browser's context again",
+   "url": "https://github.com/ardia-browser/ardia/pull/1621",
+   "author": "gnai",
+   "branch": "fix/endpoint-verification-context-info",
+   "head": "8f840f4895cbe7e1f3e7fbe905871abffc5d5247",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:43:57Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:unvouched",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 1922,
+   "title": "Windows: the sidebar and toolbar blur what's behind them (Acrylic), and the theme's grain draws",
+   "url": "https://github.com/ardia-browser/ardia/pull/1922",
+   "author": "lord-ungrateful",
+   "branch": "feat/windows-acrylic-and-grain",
+   "head": "d1def8fe226431e4c74f9b79babcff1010c96e40",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:43:48Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2411,
+   "title": "Settings: render the selected pane without loading unrelated sections",
+   "url": "https://github.com/ardia-browser/ardia/pull/2411",
+   "author": "zero-r3x1",
+   "branch": "fix/settings-active-pane-loading",
+   "head": "2d7fb37d1fd1271c1d6ad52be5aaf6865dd04426",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:43:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3220,
+   "title": "apps/site: refresh typography, color system, benchmark tables, and demo controls",
+   "url": "https://github.com/ardia-browser/ardia/pull/3220",
+   "author": "levelorbit",
+   "branch": "site-redesign",
+   "head": "784331e447ed92d767b630b9c1716d4d8f58467a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:43:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Linked issue / linked-issue, Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3282,
+   "title": "Fingerprinting: pages read common hardware values",
+   "url": "https://github.com/ardia-browser/ardia/pull/3282",
+   "author": "BennettSchwartz",
+   "branch": "fix/common-hardware-fingerprint",
+   "head": "6bf7d6199a9a36d18448be619a9560cad81383cf",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:42:58Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3380,
+   "title": "Live folders: GitHub's search API recovers pull requests a classic token policy hides",
+   "url": "https://github.com/ardia-browser/ardia/pull/3380",
+   "author": "Mosko4",
+   "branch": "github-rest-fallback",
+   "head": "38d93524202cebac96e6ba50e26b808abe686a71",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-01T22:42:52Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3581,
+   "title": "Chromium settings: \"Open new tabs next to the active tab\" picks Next to current tab",
+   "url": "https://github.com/ardia-browser/ardia/pull/3581",
+   "author": "ArnavBallinCode",
+   "branch": "chromium-settings-follow-helium-switches",
+   "head": "be48d684912685103d940106e29ea6045e2d55c2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:42:41Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3583,
+   "title": "Chromium settings: turning off quick page link copying clears Copy URL's ⇧⌘C",
+   "url": "https://github.com/ardia-browser/ardia/pull/3583",
+   "author": "ArnavBallinCode",
+   "branch": "chromium-settings-copy-url-key",
+   "head": "064ccd2f28e336f6fe7516c6054a906e216f856e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:42:37Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3617,
+   "title": "Settings: Open files in WebKit, under Engine per site",
+   "url": "https://github.com/ardia-browser/ardia/pull/3617",
+   "author": "thejoaosv",
+   "branch": "files-engine-toggle",
+   "head": "27e98e14e970ea77f4d07c9b6f34401ada08b719",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:42:30Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4059,
+   "title": "Dev shell: Node 24, pnpm 11 and CocoaPods from a Nix flake",
+   "url": "https://github.com/ardia-browser/ardia/pull/4059",
+   "author": "ryoppippi",
+   "branch": "chore/nix-dev-shell",
+   "head": "3e3627ef4b0dea4cb5e67793a312473ee86a2041",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:42:24Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5943,
+   "title": "GPUI sidebar: folders, groups and splits dropped beside a collapsed group land next to it",
+   "url": "https://github.com/ardia-browser/ardia/pull/5943",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5690",
+   "head": "7a7a89a2396c426c68933710c4544d461f7322c8",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:07:40Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4908,
+   "title": "Mac: Cancel on an app link's prompt closes the blank tab that link opened",
+   "url": "https://github.com/ardia-browser/ardia/pull/4908",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4897",
+   "head": "0d04dedd6fadea2fb5b987ebd192ca8032c9a512",
+   "base": "issue-watch/4885",
+   "draft": false,
+   "updatedAt": "2026-12-01T22:03:30Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5951,
+   "title": "Process-group liveness checks count a group of zombies as gone",
+   "url": "https://github.com/ardia-browser/ardia/pull/5951",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5759",
+   "head": "90e2a5024a0884d8258ab2441eda72e7cf1eb53a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T21:46:29Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5358,
+   "title": "WebKit clipboard guard: read it off the page's own controller instead of a map keyed by a freed page's address",
+   "url": "https://github.com/ardia-browser/ardia/pull/5358",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5231",
+   "head": "7044fd7bfa85bf6ee3d132a2ac66a4f6693b6b22",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T21:17:57Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6059,
+   "title": "Windows: the app menu closes when you click the page",
+   "url": "https://github.com/ardia-browser/ardia/pull/6059",
+   "author": "screen-gd",
+   "branch": "fix/windows-menu-page-click",
+   "head": "c132798e14d6706a392c48cbf580c9ecff1c8618",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T21:10:28Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4979,
+   "title": "Sign-in carry: a WebKit purge no longer signs Chromium out",
+   "url": "https://github.com/ardia-browser/ardia/pull/4979",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4957",
+   "head": "0c6f2360937ac484a08bd0ea2709ac46b6f0b479",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T20:55:37Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6048,
+   "title": "Mac: the page frame moves the window, and Little Ardia's address field drags it",
+   "url": "https://github.com/ardia-browser/ardia/pull/6048",
+   "author": "oalhait",
+   "branch": "fix/window-drag-frame",
+   "head": "225182347c4dc44fcad9f169e955f7f1b8141717",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T20:50:10Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6035,
+   "title": "Android Liquid Glass: the search sheet arrives instead of cutting in",
+   "url": "https://github.com/ardia-browser/ardia/pull/6035",
+   "author": "shivamhwp",
+   "branch": "t3/android-search-sheet-6019",
+   "head": "41128884d21f19d1177a6b579bba26a48e995758",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T20:39:34Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "bug",
+    "vouch:trusted",
+    "android"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4787,
+   "title": "GPUI full screen frame: Remove keeps the frame while the menu bar is shown",
+   "url": "https://github.com/ardia-browser/ardia/pull/4787",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4778",
+   "head": "60397c4560a0e4e1542d2070e6a8cf0ae508d107",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T20:35:41Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5740,
+   "title": "GPUI: middle-clicking Reload duplicates the tab",
+   "url": "https://github.com/ardia-browser/ardia/pull/5740",
+   "author": "shivamhwp",
+   "branch": "t3/gpui-middle-click-duplicate",
+   "head": "d0c409969e4ab5aae2e8894d12cb3fc8f9116933",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T19:45:58Z",
+   "gate": "pending",
+   "gateReasons": [
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "land"
+   ],
+   "stalled": [
+    "Still waiting: Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ]
+  },
+  {
+   "number": 3592,
+   "title": "Sidebar: the whole page frame beside a hidden sidebar opens the peek",
+   "url": "https://github.com/ardia-browser/ardia/pull/3592",
+   "author": "daniel-inderos",
+   "branch": "fix/sidebar-peek-frame-hover",
+   "head": "f91c1b276de32cd3ddd0c32bb72f7e7de9462305",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T19:38:12Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: bug-fix-only",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5949,
+   "title": "Prebuilt engine rows: linux-x64 3e64b76a3978 and 9b7efdeca352, mac-arm64 5f62136af4c9, Windows a86a07207f21",
+   "url": "https://github.com/ardia-browser/ardia/pull/5949",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5816",
+   "head": "d9caf642b8a9cfe0357931b812a4c84096c65247",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T19:27:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6009,
+   "title": "Content blocker: x.com stops reloading itself on the logo splash",
+   "url": "https://github.com/ardia-browser/ardia/pull/6009",
+   "author": "mvanhorn",
+   "branch": "fix/x-app-context-unbreak",
+   "head": "a8301f09fdcf6cc28d932fe0217bedebd0af614e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T18:58:47Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linked issue / linked-issue",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 6008,
+   "title": "Restore bookmark HTML import on Windows WebUI",
+   "url": "https://github.com/ardia-browser/ardia/pull/6008",
+   "author": "mantrakp04",
+   "branch": "fix/windows-bookmark-html",
+   "head": "2eb22ece6f8efb27210cbb9846cdbbf9c09afadd",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T18:56:23Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / repository, vouch and stale tests"
+   ],
+   "threads": 2,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2850,
+   "title": "Picture in Picture: an optional button on videos opens it in one click",
+   "url": "https://github.com/ardia-browser/ardia/pull/2850",
+   "author": "remixtedi",
+   "branch": "pip-button-on-videos",
+   "head": "1f6610a44179b4941753417097ffde2d5553e7f4",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T18:49:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: bug-fix-only",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5724,
+   "title": "Tabs: Dim title dims unloaded tabs without Fade",
+   "url": "https://github.com/ardia-browser/ardia/pull/5724",
+   "author": "shivamhwp",
+   "branch": "t3/strike-unloaded-tabs",
+   "head": "67339b62e5dbc0739c05719d4f9ed1a2006d5639",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T18:38:32Z",
+   "gate": "pending",
+   "gateReasons": [
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "land"
+   ],
+   "stalled": [
+    "Still waiting: Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ]
+  },
+  {
+   "number": 5729,
+   "title": "Tabs on top: the selected tab's body and feet meet on the same device pixel at every interface size",
+   "url": "https://github.com/ardia-browser/ardia/pull/5729",
+   "author": "shivamhwp",
+   "branch": "t3/gpui-tab-seam-fix",
+   "head": "d3a5cac01f041e038c0a4124b241d8d579e4cd32",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T18:38:01Z",
+   "gate": "pending",
+   "gateReasons": [
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "land"
+   ],
+   "stalled": [
+    "Still waiting: Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ]
+  },
+  {
+   "number": 4764,
+   "title": "Copy Screenshot (⇧⌘1) copies the visible page to the clipboard",
+   "url": "https://github.com/ardia-browser/ardia/pull/4764",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4710",
+   "head": "c94d91d534d976052ccbe1f222d1f2c2b03bb167",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T18:13:26Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4611,
+   "title": "GPUI sidebar: the tab list, tab group panels and Top Apps folders get a scroll bar",
+   "url": "https://github.com/ardia-browser/ardia/pull/4611",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4550",
+   "head": "8369d499e035db38e49415ae7c0b7318fc0d7bd4",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T17:57:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5979,
+   "title": "GPUI: a duplicated WebKit tab keeps its back and forward history",
+   "url": "https://github.com/ardia-browser/ardia/pull/5979",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5730",
+   "head": "03115e0f01b546305c9b01641d8fcb2aed136c8e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T17:56:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2046,
+   "title": "Profile switcher: keep the active icon when profiles overflow",
+   "url": "https://github.com/ardia-browser/ardia/pull/2046",
+   "author": "mjkang-estrella",
+   "branch": "fix-active-profile-icon-overflow",
+   "head": "994b604d012897c9ccaaed7594e1286e9082292e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T17:56:07Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5846,
+   "title": "fix(sync): a profile with no window open no longer grows the sync store until every launch crashes",
+   "url": "https://github.com/ardia-browser/ardia/pull/5846",
+   "author": "torztomasz",
+   "branch": "fix/sync-apply-retries-bloat",
+   "head": "b57a3f33400d45ca99f6c40d0e57bdeab2c2f968",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T17:35:15Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "run-ci",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 478,
+   "title": "F5 reloads the page",
+   "url": "https://github.com/ardia-browser/ardia/pull/478",
+   "author": "LaganYT",
+   "branch": "feat/f5-reload",
+   "head": "83c9fc0dd3f53dd318f8185f187f660adba7ae0d",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T16:51:38Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "enhancement",
+    "incomplete",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5055,
+   "title": "GPUI folder watch: a new FSEvents stream replays writes made while it registers",
+   "url": "https://github.com/ardia-browser/ardia/pull/5055",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5040",
+   "head": "27e3a79729823c64bbc612c5644ba76fbd4dfb57",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T16:31:24Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5800,
+   "title": "iPhone: the page's Share sheet offers Add to Home Screen",
+   "url": "https://github.com/ardia-browser/ardia/pull/5800",
+   "author": "SharoonRafeek",
+   "branch": "iphone-share-add-to-home-screen",
+   "head": "e9c1360f4f2e3cc6144823ceee1148fdd6752cc5",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T15:29:12Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), iOS (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5944,
+   "title": "build-sim-app: keep hermesc with the cached native app",
+   "url": "https://github.com/ardia-browser/ardia/pull/5944",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5757",
+   "head": "eec6099ed33ecea8e70768dd2c3d36c7d88b5bce",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T15:24:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4717,
+   "title": "Windows engine: tabs keep their site icons",
+   "url": "https://github.com/ardia-browser/ardia/pull/4717",
+   "author": "AhmedNSidd",
+   "branch": "fix/windows-favicon",
+   "head": "6685904c926cc9f5826808558230f324b82f801a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T15:04:07Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: bug-fix-only",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5890,
+   "title": "GPUI DevTools: dock where you put them, with no empty strip beside the page",
+   "url": "https://github.com/ardia-browser/ardia/pull/5890",
+   "author": "maciekzygmunt",
+   "branch": "fix-nightly-devtools",
+   "head": "14cd718920d593af676c4ddca230a227e3862c9f",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T15:03:53Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5927,
+   "title": "feat: Command bar: @tabs, @bookmarks and @history narrow results to one source",
+   "url": "https://github.com/ardia-browser/ardia/pull/5927",
+   "author": "mvanhorn",
+   "branch": "fix/command-bar-tabs-bookmarks-history-scopes",
+   "head": "c91789f89307a43d04770849ea33ddbf64f2d594",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-01T14:52:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linked issue / linked-issue",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5389,
+   "title": "Android: filter rules for frames, images and stylesheets apply to addresses with no file extension",
+   "url": "https://github.com/ardia-browser/ardia/pull/5389",
+   "author": "AndroidPoet",
+   "branch": "fix/android-frame-rules",
+   "head": "03216c4cf1ea4b8987849d6e3cfbbdfe5c0ca775",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T14:17:43Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Android (no jobs ran), Checks (no jobs ran), Conventions (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "run-ci"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5919,
+   "title": "Live folders: a refresh can't wait forever on a silent server",
+   "url": "https://github.com/ardia-browser/ardia/pull/5919",
+   "author": "piafriedenberger-holidu",
+   "branch": "fix-live-refresh-timeout",
+   "head": "9b809146539bb023821ecfc4b4f19caf11a9c6b2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T14:05:23Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5878,
+   "title": "GPUI: add AdGuard to native messaging known hosts",
+   "url": "https://github.com/ardia-browser/ardia/pull/5878",
+   "author": "kukanggg89",
+   "branch": "add-adguard-native-messaging-host",
+   "head": "5a4fdd75e57ddfdd3c93c48708e257c968836496",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T13:39:22Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Conventions (no jobs ran), GPUI (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 668,
+   "title": "Boosts: per-site colours, fonts, zaps, CSS and JS",
+   "url": "https://github.com/ardia-browser/ardia/pull/668",
+   "author": "LaganYT",
+   "branch": "t3/0ebca04d",
+   "head": "74bb2a18a1b0098bb209c3f5469bffe193e70488",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T12:53:59Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4440,
+   "title": "Page frame: pages and Split View panes can keep rounded corners when the frame is None",
+   "url": "https://github.com/ardia-browser/ardia/pull/4440",
+   "author": "TechSupportz",
+   "branch": "feat/page-corners",
+   "head": "fb0cbafddcfc6c6e7f496c3f9b34674aa7f9ea19",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T12:52:50Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5705,
+   "title": "Sync store: its lock is let go of explicitly, so a child's copy can't keep it",
+   "url": "https://github.com/ardia-browser/ardia/pull/5705",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5370",
+   "head": "57e05c53077c33c4f72672ed4877fdf7cd35c863",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T12:21:17Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4598,
+   "title": "Peek: a click on the sidebar or the tab strip closes it, unless it switches tabs (#4576)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4598",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4576",
+   "head": "9468ae01f28d110ba7b1d271758279ebe61a7c08",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T12:04:10Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5848,
+   "title": "GPUI page menu: Translate to <language> and Show Original on a page's right-click menu",
+   "url": "https://github.com/ardia-browser/ardia/pull/5848",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5538",
+   "head": "e063c94139f55ee5c8e8ece81d8e6d83501401a2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T11:39:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5050,
+   "title": "GPUI plugins: official theme files are read only when their bytes match the pinned archive",
+   "url": "https://github.com/ardia-browser/ardia/pull/5050",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4991",
+   "head": "97ac93ddd82697f18a99d5cb8b6bff667af35ff1",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T10:34:58Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5839,
+   "title": "GPUI New Tab: the bar and the mark make room for a sidebar that floats out over an empty window",
+   "url": "https://github.com/ardia-browser/ardia/pull/5839",
+   "author": "yagoinved",
+   "branch": "fix/5071-ntp-clears-floating-sidebar",
+   "head": "9e0cec5470972847346ae3bafd667114b219180d",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T10:10:18Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks / repository, vouch and stale tests",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5782,
+   "title": "Mac: a key held in the New Tab bar no longer repeats into the page",
+   "url": "https://github.com/ardia-browser/ardia/pull/5782",
+   "author": "FelixKewa",
+   "branch": "fix/held-keys-reach-pages",
+   "head": "6e39ba18b51a859b90f4bbf3c2614d40ff43fa1c",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T08:09:07Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5776,
+   "title": "Release notes: 0.2.50-nightly.1 is dated the day it shipped, and the preflight checks the date",
+   "url": "https://github.com/ardia-browser/ardia/pull/5776",
+   "author": "torztomasz",
+   "branch": "fix/nightly-1-date",
+   "head": "569c082dd01934b8a81bf2ba3ab69518037e33e7",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T08:06:52Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4594,
+   "title": "Settings › Profiles keeps your picked profile after Settings closes",
+   "url": "https://github.com/ardia-browser/ardia/pull/4594",
+   "author": "FelixKewa",
+   "branch": "fix/settings-profile-resets",
+   "head": "d7cb9cba703579f6cc5ee951ad3ab516e516205b",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T08:03:23Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4605,
+   "title": "Mac full screen: pinned tabs move up into the traffic lights' band",
+   "url": "https://github.com/ardia-browser/ardia/pull/4605",
+   "author": "FelixKewa",
+   "branch": "fix/mac-fullscreen-sidebar-gap",
+   "head": "57e89337d4184fdc93712157a18599b6a55ed454",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T07:59:55Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4903,
+   "title": "Feat: Add tab containers with isolated site data (Webkit)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4903",
+   "author": "Neved4",
+   "branch": "feat/webkit-containers",
+   "head": "9e55cffd9ff3f526e8dbe28ef0d731779f4d1793",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T07:47:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / browser tests, share 4 of 6, GPUI / GPUI crates",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2742,
+   "title": "Profile switcher: the active profile keeps its icon when the others fall back to dots",
+   "url": "https://github.com/ardia-browser/ardia/pull/2742",
+   "author": "KittichoteKamalapirat",
+   "branch": "profile-switcher-active-icon",
+   "head": "a5b46e2d26e54cb7d4f5a0b4ef531d0633590971",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T06:59:42Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "already-claimed"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5736,
+   "title": "Windows: Settings search leaves out the Calendar rows Windows doesn't have",
+   "url": "https://github.com/ardia-browser/ardia/pull/5736",
+   "author": "NoorChasib",
+   "branch": "fix/windows-search-calendar",
+   "head": "1bfb71ca041717ad2851a4619e1fdf1ff3ed1453",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-01T05:43:35Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "over-limit"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5735,
+   "title": "Windows: Settings search leaves out Update channel, which Windows doesn't offer",
+   "url": "https://github.com/ardia-browser/ardia/pull/5735",
+   "author": "NoorChasib",
+   "branch": "fix/windows-search-update-channel",
+   "head": "50684ee2948c48f5628d0aa843dd5f2833959551",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-01T05:43:18Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "over-limit"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5744,
+   "title": "GPUI crash context: count the Settings window's pane in ctx_webui_pages",
+   "url": "https://github.com/ardia-browser/ardia/pull/5744",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5381",
+   "head": "a42928acf974ea6d8fc81ddb8090c00ad2ed4a35",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T05:37:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4905,
+   "title": "Hover card: an optional page preview, and a line with roughly how much memory the tab uses",
+   "url": "https://github.com/ardia-browser/ardia/pull/4905",
+   "author": "NoorChasib",
+   "branch": "feat/tab-hover-card-preview-memory",
+   "head": "076f200dced390974329e934845c96ac796bc46c",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-01T04:54:24Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Mac (no jobs ran), Windows (no jobs ran), bug-fix-only",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4951,
+   "title": "Linux and Windows: Settings search again leaves out settings this build can't use",
+   "url": "https://github.com/ardia-browser/ardia/pull/4951",
+   "author": "NoorChasib",
+   "branch": "fix/settings-search-hidden-rows",
+   "head": "ae8a4679ac549223447ab28e60e4b0c3be51c19a",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-12-01T04:42:26Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4947,
+   "title": "feat: Search Tabs: close open tabs directly from the search panel",
+   "url": "https://github.com/ardia-browser/ardia/pull/4947",
+   "author": "mvanhorn",
+   "branch": "fix/search-tabs-close-open-tabs",
+   "head": "328969034a71cef6922e4604bcd00e3873c1e1f8",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T04:35:52Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: GPUI / GPUI crates",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5704,
+   "title": "Sync: a declined apply no longer journals a new write-ahead batch every cycle",
+   "url": "https://github.com/ardia-browser/ardia/pull/5704",
+   "author": "mantrakp04",
+   "branch": "bonzai/sync-state-growth",
+   "head": "38d9a38b6a4987421c204f4ea47b4898e91e1f0c",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T03:39:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 4,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5651,
+   "title": "GPUI sync: held edits, skipped profiles, synced homes, refused-stamp files, pin holders, pre-upgrade folds",
+   "url": "https://github.com/ardia-browser/ardia/pull/5651",
+   "author": "mantrakp04",
+   "branch": "t3/gpui-sync-followups",
+   "head": "2a966e8aaec567daa25ca59fe67de3bc80301cde",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T02:59:27Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: GPUI / GPUI crates"
+   ],
+   "threads": 2,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5689,
+   "title": "fix(desktop): preserve typed redirects saved by other windows",
+   "url": "https://github.com/ardia-browser/ardia/pull/5689",
+   "author": "ZiyanSolanki",
+   "branch": "fix/5544-typed-redirect-transactions",
+   "head": "240c69d658552f4ccb822b8f3598f9179f97cff4",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T02:22:47Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Conventions (no jobs ran), GPUI (no jobs ran), Linux (no jobs ran), Mac (no jobs ran), Windows (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5673,
+   "title": "GPUI: sidebar slide, peeks and list scrolling at full rate in Low Power Mode and behind another app",
+   "url": "https://github.com/ardia-browser/ardia/pull/5673",
+   "author": "shivamhwp",
+   "branch": "t3/gpui-interactive-motion-caps",
+   "head": "697739146280e5bdd45053df4ec083e376295649",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T02:22:00Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2632,
+   "title": "Telemetry: count refused file drags and page drag-type changes (data only)",
+   "url": "https://github.com/ardia-browser/ardia/pull/2632",
+   "author": "mantrakp04",
+   "branch": "bonzai/file-drop-refusal-counts",
+   "head": "fd43660391a496f06951bdcadedaa4fe787a6212",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T02:18:15Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "priority: medium"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5591,
+   "title": "gpui-checks, the push guard and the GPUI workflow count repo files a crate reads as that crate's inputs",
+   "url": "https://github.com/ardia-browser/ardia/pull/5591",
+   "author": "shivamhwp",
+   "branch": "t3/gpui-checks-inputs",
+   "head": "72649289336b435c1cd1220fe12b97b385bb244e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T02:10:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5512,
+   "title": "GPUI: Hide Toolbar keeps the toolbar hidden until the pointer reaches the top edge",
+   "url": "https://github.com/ardia-browser/ardia/pull/5512",
+   "author": "shivamhwp",
+   "branch": "t3/gpui-hide-toolbar-5421",
+   "head": "ba82797df20d3968fdae6574051d2ce5eeaf7201",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T01:48:56Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4641,
+   "title": "iPhone Duo: the page draws under the control strip, as it does in Safari",
+   "url": "https://github.com/ardia-browser/ardia/pull/4641",
+   "author": "ThennPatrick",
+   "branch": "iphone-duo-strip-like-safari",
+   "head": "d5ff6ebce4466d7ee116c927e392d2714b85cac7",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-12-01T00:49:28Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), bug-fix-only, iOS (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "run-ci",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5615,
+   "title": "Page full screen hides the menu bar when macOS keeps it in full screen",
+   "url": "https://github.com/ardia-browser/ardia/pull/5615",
+   "author": "shivamhwp",
+   "branch": "fix/page-full-screen-menu-bar",
+   "head": "547aae7d80dd1dff27b01117517168903edd427a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T23:53:34Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5595,
+   "title": "perf-hillclimb: typing echo timed in the address field's own box, apart from the suggestion rows",
+   "url": "https://github.com/ardia-browser/ardia/pull/5595",
+   "author": "shivamhwp",
+   "branch": "perf-typing-echo",
+   "head": "690358ff0507a9e941f1f640f1af78833143465c",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T23:44:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 2,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5601,
+   "title": "perf-hillclimb: every summary table says beside its numbers whether the host was loaded",
+   "url": "https://github.com/ardia-browser/ardia/pull/5601",
+   "author": "shivamhwp",
+   "branch": "perf-loaded-host-column",
+   "head": "875407a4536eeec7255c8b66f07a20ddd8ea4e63",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T23:43:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5598,
+   "title": "perf-hillclimb: an iPhone telemetry start the gesture calls rule out isn't used to place gestures",
+   "url": "https://github.com/ardia-browser/ardia/pull/5598",
+   "author": "shivamhwp",
+   "branch": "perf-gesture-placement",
+   "head": "343cb546fc9ecdfe8b05af99e56246964a163a31",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T23:42:08Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 2,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5593,
+   "title": "perf-hillclimb: a refused recorder teardown still stops the local recorder before the refusal propagates",
+   "url": "https://github.com/ardia-browser/ardia/pull/5593",
+   "author": "shivamhwp",
+   "branch": "perf-recorder-teardown",
+   "head": "c102bf38b6f787730f448097f75220db4dad2fa2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T23:31:44Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3867,
+   "title": "Sync: profile changes made elsewhere while a profile's sync is off arrive when it's turned back on",
+   "url": "https://github.com/ardia-browser/ardia/pull/3867",
+   "author": "HiberNuts",
+   "branch": "fix/profile-sync-off",
+   "head": "770028efd59208e6da8c88fce464160b5c13a970",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T22:39:52Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "already-claimed"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5312,
+   "title": "GPUI harness: hidden instances draw their frames; scripts/perf/gpui-frames measures them",
+   "url": "https://github.com/ardia-browser/ardia/pull/5312",
+   "author": "shivamhwp",
+   "branch": "t3/gpui-hidden-frames-harness",
+   "head": "315a99124eb5774c52215795df35a90b587fc6cf",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T22:15:01Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5008,
+   "title": "Phone: corex-test filters reach every module",
+   "url": "https://github.com/ardia-browser/ardia/pull/5008",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4956-corex-test",
+   "head": "6a562f9a3cb50daf4b6e522f863e1fe489ac3e1c",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T21:57:15Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5285,
+   "title": "GPUI: tab strip edge auto-scroll, held reveal, stretch after a close",
+   "url": "https://github.com/ardia-browser/ardia/pull/5285",
+   "author": "mantrakp04",
+   "branch": "t3/deferred-d1-top",
+   "head": "aa6e01b53b75f0a0407a4b3b224ef59604ed688f",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-11-30T20:56:11Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Draft: mark it ready for review",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4816,
+   "title": "Toolbar: a Like Arc look centres the address, with Copy URL beside it",
+   "url": "https://github.com/ardia-browser/ardia/pull/4816",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4799",
+   "head": "037e80a9fdd95144c39439bed9072b2e4533330e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T20:51:39Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: GPUI / GPUI crates",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4656,
+   "title": "Settings window: the ardia command can see, open and close it at a pane, and its controls have accessibility names",
+   "url": "https://github.com/ardia-browser/ardia/pull/4656",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4578",
+   "head": "36fb47eaf173999287a8f1fdb73af28c6d25ec31",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T20:44:46Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: GPUI / GPUI crates",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5364,
+   "title": "Record scroll smoothness counts (dropped-frame scroll spans) in usage_counts",
+   "url": "https://github.com/ardia-browser/ardia/pull/5364",
+   "author": "mantrakp04",
+   "branch": "bonzai/scroll-smoothness-counts",
+   "head": "f180f162b411a25f9eb3cc89df2c1bb24c320fd3",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T19:34:12Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 1,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5141,
+   "title": "GPUI control socket: DevTools session ends and the connection count survive an engine event overflow",
+   "url": "https://github.com/ardia-browser/ardia/pull/5141",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4966",
+   "head": "d50f10f6fe9544c7716ae72103f7ef4f4609242b",
+   "base": "issue-watch/4967",
+   "draft": false,
+   "updatedAt": "2026-11-30T16:41:32Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4809,
+   "title": "Command bar: a matching open tab comes before a new search or reopening its site, as in Arc",
+   "url": "https://github.com/ardia-browser/ardia/pull/4809",
+   "author": "shivamhwp",
+   "branch": "issue-watch/4798",
+   "head": "f3b5a066fc67d015a071cba76ad05bf4964d4482",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T16:11:14Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5183,
+   "title": "GPUI: closing a background tab with a DevTools session open no longer crashes",
+   "url": "https://github.com/ardia-browser/ardia/pull/5183",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5083",
+   "head": "e1dd24d28e77d5b628609fee23b7c1d9f8143f30",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T16:08:59Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3551,
+   "title": "Linux: update checks no longer fail when GitHub's API rate limit is used up",
+   "url": "https://github.com/ardia-browser/ardia/pull/3551",
+   "author": "EhsanulHaqueSiam",
+   "branch": "linux-update-check-rate-limit",
+   "head": "7291f5bbb7bf6ab99ce760fd77ac3e5e73aea654",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:57:48Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 597,
+   "title": "Popups: Open as Tab in the origin strip moves the page into a tab",
+   "url": "https://github.com/ardia-browser/ardia/pull/597",
+   "author": "LaganYT",
+   "branch": "feat/popup-open-as-tab",
+   "head": "bf23b1540b5712c5cca0b1db59cc8e49ebcafcad",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:54:41Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Running: Macroscope - Correctness Check",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5154,
+   "title": "Engine: enable captive portal detection and Wi-Fi sign-in",
+   "url": "https://github.com/ardia-browser/ardia/pull/5154",
+   "author": "ruck-syu",
+   "branch": "captive-portal-engine",
+   "head": "5203ef9cc2a97d0d7ba17b75ba08d3542ebf1da5",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:41:26Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Conventions (no jobs ran), Engine CI (no jobs ran), Engine series (no jobs ran), Linux (no jobs ran), Mac (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 484,
+   "title": "Install Page as App",
+   "url": "https://github.com/ardia-browser/ardia/pull/484",
+   "author": "LaganYT",
+   "branch": "feat/install-page-as-app",
+   "head": "5cfa1f41cb2dae5d810227d663872c96f44b6afa",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:36:01Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Linux / gate, Mac / gate, Windows / gate",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "enhancement",
+    "incomplete",
+    "vouch:unvouched",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 718,
+   "title": "Command bar: an opt-in setting finds open tabs in every profile",
+   "url": "https://github.com/ardia-browser/ardia/pull/718",
+   "author": "M4n0x",
+   "branch": "dev/search-tabs-across-profiles",
+   "head": "2847ee077caa2d55edff04c09242dfba5611625a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:34:43Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Android (no jobs ran), Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), iOS (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:unvouched",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 764,
+   "title": "Updates: a Restart to Update button shows when an update is waiting",
+   "url": "https://github.com/ardia-browser/ardia/pull/764",
+   "author": "M4n0x",
+   "branch": "dev/update-availability-button",
+   "head": "29b95904b35e7b1c46b51ccb049e4ed24f8fd19e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:34:39Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Mac (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:unvouched",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3486,
+   "title": "Show Simplified Chinese shell copy when the system language is zh-Hans.",
+   "url": "https://github.com/ardia-browser/ardia/pull/3486",
+   "author": "zhupian",
+   "branch": "zh-hans-shell-ui",
+   "head": "437eb222128a274689e4b4a3bf69df97c79fc573",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:31:02Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Linked issue / linked-issue, Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only, iOS (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 3835,
+   "title": "Pin and reorder Copy URL and Bookmark in the address bar",
+   "url": "https://github.com/ardia-browser/ardia/pull/3835",
+   "author": "franklegolasyoung",
+   "branch": "feature/pinned-address-bar-buttons",
+   "head": "d3ed3495a8b5845f4d44ba968f2644f4a19bd1b1",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:30:50Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Linked issue / linked-issue, bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5072,
+   "title": "Picture in Picture: a press on the PiP no longer closes it while the full-screen window is on another Space",
+   "url": "https://github.com/ardia-browser/ardia/pull/5072",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5054",
+   "head": "82131a554ddb4748b6bff4342f6c5dbf82437496",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:12:41Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2563,
+   "title": "Search: a Bangs switch lets a custom engine handle its own bangs",
+   "url": "https://github.com/ardia-browser/ardia/pull/2563",
+   "author": "Neel2107",
+   "branch": "t3/2436-bangs-switch",
+   "head": "40c26eb6311200afd24c2dbc9e7e11336d1e645a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T15:08:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4728,
+   "title": "Apple Passwords and Me card autofill in Chromium and WebKit tabs",
+   "url": "https://github.com/ardia-browser/ardia/pull/4728",
+   "author": "advenimus",
+   "branch": "advenimus/apple-passwords",
+   "head": "6f2c2b6d6ff49ec514f5bb3471cc6b1625d234c2",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T13:42:58Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Engine CI (no jobs ran), Engine series (no jobs ran), Linux (no jobs ran), Mac (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only, iOS (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5060,
+   "title": "Telemetry: count Canal+ WebKit media faults and visits apart",
+   "url": "https://github.com/ardia-browser/ardia/pull/5060",
+   "author": "mantrakp04",
+   "branch": "bonzai/canal-webkit-faults",
+   "head": "6c4aa0ec331f2aeafbffcc354a573f9afa597aa1",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T12:24:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 2,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4810,
+   "title": "Windows WebUI: route Peek clicks in cross-site frames",
+   "url": "https://github.com/ardia-browser/ardia/pull/4810",
+   "author": "Neved4",
+   "branch": "fix/windows-peek-oopif",
+   "head": "c1129130101624ab73f5820b980d2d953f37a11f",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T12:12:47Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 646,
+   "title": "Bookmarks: allow to choose URL or icon-only labels for unnamed bookmarks",
+   "url": "https://github.com/ardia-browser/ardia/pull/646",
+   "author": "Neved4",
+   "branch": "bookmark-labels",
+   "head": "923350cb7d56c0ba78ddb0a2bed5bc978a92db45",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T11:32:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / browser tests, share 1 of 6, Checks / browser tests, share 4 of 6, Conventions / conventions across the repository",
+    "Conventions didn't run on this head",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 687,
+   "title": "Tabs: show closed tab groups from the bookmarks bar",
+   "url": "https://github.com/ardia-browser/ardia/pull/687",
+   "author": "Neved4",
+   "branch": "saved-groups",
+   "head": "3f0fb56d1ac110f0e884c66d53e5cf59f0f94cf3",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T11:32:21Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / browser tests, share 1 of 6, Checks / browser tests, share 3 of 6, Checks / browser tests, share 4 of 6, Conventions / conventions across the repository, Linux / checks (UI)",
+    "Conventions didn't run on this head",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 1370,
+   "title": "Bookmarks: add Cut, Copy, and Paste for bookmark trees",
+   "url": "https://github.com/ardia-browser/ardia/pull/1370",
+   "author": "Neved4",
+   "branch": "bookmark-clipboard",
+   "head": "9be9d51b719936bacec0e74b5683b59147075212",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T11:22:25Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linux / checks (UI)",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4792,
+   "title": "Fix: Tidy Tabs can run while its setting is off",
+   "url": "https://github.com/ardia-browser/ardia/pull/4792",
+   "author": "Neved4",
+   "branch": "fix/tidy-tabs-setting-guard",
+   "head": "0278fad749dfd3e32b32a3842e4952508095459c",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T11:15:13Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / browser tests, share 1 of 6",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2327,
+   "title": "Dev harness: the keys: event types d, e and f like every other letter",
+   "url": "https://github.com/ardia-browser/ardia/pull/2327",
+   "author": "ninadvyas",
+   "branch": "dev-keys-d-e",
+   "head": "5266b271dcfa92b20dd1e3b670d71fb6bf34951e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T10:28:55Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2315,
+   "title": "Split View: closing one of two Top Apps split together closes only that pane",
+   "url": "https://github.com/ardia-browser/ardia/pull/2315",
+   "author": "ninadvyas",
+   "branch": "top-app-split-close",
+   "head": "4d3c0e564956401dc0543f17cd23360defb97278",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T10:28:50Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2159,
+   "title": "Password fields: the show-password eye stays off a password the browser autofilled",
+   "url": "https://github.com/ardia-browser/ardia/pull/2159",
+   "author": "ninadvyas",
+   "branch": "password-eye-autofill",
+   "head": "0c7e2170147decc14c045996fcd9eaa47de30914",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T10:28:49Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5041,
+   "title": "Windows WebUI: search.engines answers { list: { engines } } and the external-app allowance calls are compiled in",
+   "url": "https://github.com/ardia-browser/ardia/pull/5041",
+   "author": "mantrakp04",
+   "branch": "bonzai/win-engine-call-contract",
+   "head": "54a6b4bb55b07fc1db7914366ef6468fc180b653",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T09:32:34Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / browser tests, share 3 of 6, Conventions / conventions across the repository",
+    "Conventions didn't run on this head"
+   ],
+   "threads": 2,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4900,
+   "title": "Linux: rapid clicks on a tab's ✕ close each tab instead of opening Rename or switching",
+   "url": "https://github.com/ardia-browser/ardia/pull/4900",
+   "author": "devsouhardo",
+   "branch": "fix/linux-tab-close-rapid-click-rename",
+   "head": "c50922e721f797733293555d92edfb11f2b9e39e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T08:58:47Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5029,
+   "title": "corex-test: give each stdin patch its own file",
+   "url": "https://github.com/ardia-browser/ardia/pull/5029",
+   "author": "shivamhwp",
+   "branch": "issue-watch/5005",
+   "head": "8164dd4862ded659d7fc683e899daad63e5fe216",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T08:19:35Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "MERGEABLE",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4937,
+   "title": "feat: Sleep Background Tabs from menus, multi-select, and Command Bar",
+   "url": "https://github.com/ardia-browser/ardia/pull/4937",
+   "author": "mvanhorn",
+   "branch": "fix/sleep-background-tabs",
+   "head": "f58657372f89a02f93cab147d708d8146f77dec8",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T08:00:30Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linked issue / linked-issue",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5024,
+   "title": "fix(ui): let Escape dismiss sheets from any focused control",
+   "url": "https://github.com/ardia-browser/ardia/pull/5024",
+   "author": "ikymory",
+   "branch": "fix-sheet-escape-with-focus",
+   "head": "966508368d0ff3871c491b4e0e315901ddf5822b",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T07:49:38Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Conventions (no jobs ran), Linked issue / linked-issue, Linux (no jobs ran), Windows (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 5016,
+   "title": "Linux and Windows: a black custom theme paints black (#4549)",
+   "url": "https://github.com/ardia-browser/ardia/pull/5016",
+   "author": "mantrakp04",
+   "branch": "bonzai/linux-black-theme",
+   "head": "550c8dc3705cd045cfb04dd6d21353ee63a2645a",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T07:39:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 1,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4234,
+   "title": "Plugins: a turn-off or removal that didn't happen is no longer answered ok",
+   "url": "https://github.com/ardia-browser/ardia/pull/4234",
+   "author": "mantrakp04",
+   "branch": "bonzai/plugin-disable-remove-honest-ok",
+   "head": "ae3b0e716ac9bd4141da162ef390311fddbc07e4",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T06:05:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 1,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted",
+    "priority: medium"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4458,
+   "title": "Tab switcher: a click on a card switches to it on Linux and Windows",
+   "url": "https://github.com/ardia-browser/ardia/pull/4458",
+   "author": "HiberNuts",
+   "branch": "fix/switcher-ctrl-click",
+   "head": "0745c330bd6242537156b3ef4f904a087634d858",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T06:00:52Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4984,
+   "title": "Linux tab strips: a window's page commands only its own strip",
+   "url": "https://github.com/ardia-browser/ardia/pull/4984",
+   "author": "mantrakp04",
+   "branch": "bonzai/linux-strip-own-commands",
+   "head": "a5ac8957388697d6aa9c7fd34b846ddaa9000dc8",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T05:04:58Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 1,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4941,
+   "title": "feat: Reader Mode: page themes (Auto, Light, Sepia, Dark) and column width",
+   "url": "https://github.com/ardia-browser/ardia/pull/4941",
+   "author": "mvanhorn",
+   "branch": "fix/reader-themes-and-column-width",
+   "head": "40afda819f7a552d0f994b4a300ff3c4aa6f51e5",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T04:46:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Checks / repository, vouch and stale tests, Linked issue / linked-issue",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4977,
+   "title": "Log the scheme, host and target when an internal chrome:// address is typed",
+   "url": "https://github.com/ardia-browser/ardia/pull/4977",
+   "author": "mantrakp04",
+   "branch": "bonzai/log-internal-address",
+   "head": "17ba98d77f842e68268c1c7a8bcd1a3edefe1b61",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T04:42:59Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 2,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4959,
+   "title": "Linux: the .rpm is signed and dnf and zypper update it from a repository on the release",
+   "url": "https://github.com/ardia-browser/ardia/pull/4959",
+   "author": "narasaka",
+   "branch": "nathan/rpm-repo",
+   "head": "37a43fea755dbfc223c96fded3d8aa25cb2da5d8",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T04:11:52Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 12,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4961,
+   "title": "Linux: Ardia's Flathub submission is ready to send",
+   "url": "https://github.com/ardia-browser/ardia/pull/4961",
+   "author": "narasaka",
+   "branch": "nathan/flathub",
+   "head": "bb36901572b10acddd6f16e53bdd94f64737254e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T03:36:46Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4868,
+   "title": "Keep onboarding Cancel steady during frame preview",
+   "url": "https://github.com/ardia-browser/ardia/pull/4868",
+   "author": "araeyn",
+   "branch": "fix/onboarding-cancel-position",
+   "head": "b60e7beb3f29efebc35ae9d953106f7c85b97e51",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:36:50Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4843,
+   "title": "Fix Escape in dismissible sheets",
+   "url": "https://github.com/ardia-browser/ardia/pull/4843",
+   "author": "araeyn",
+   "branch": "fix/escape-dismiss-sheets",
+   "head": "b82f184ab1418f9d8383b98c720eac1661d85d63",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:30:29Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4850,
+   "title": "Use the shared sliding selector in onboarding",
+   "url": "https://github.com/ardia-browser/ardia/pull/4850",
+   "author": "araeyn",
+   "branch": "fix/onboarding-segment-motion",
+   "head": "44ec96126ea2d8730ad9ac3d97a4dd08f4956a8e",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:27:05Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4871,
+   "title": "Hand off traffic-light positions between layouts",
+   "url": "https://github.com/ardia-browser/ardia/pull/4871",
+   "author": "araeyn",
+   "branch": "fix/traffic-lights-layout-handoff",
+   "head": "ce0015bbf45c0bd26296de4c317a80168a5ac0be",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:26:03Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4936,
+   "title": "Release & updater: native Sparkle --account signing, HTTPS feed policy, content-hashed caches, uBO phishing list (#238, #247)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4936",
+   "author": "mantrakp04",
+   "branch": "sec/fix-238-release-hardening",
+   "head": "a0c9ee5b36fb57ad0d4eecc4a070670bb994a4bd",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:22:19Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 6,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4929,
+   "title": "Notes plugin: pages, databases and docs you write and share, in Ardia",
+   "url": "https://github.com/ardia-browser/ardia/pull/4929",
+   "author": "aadesh18",
+   "branch": "t3/notes-plugin",
+   "head": "e2b9bb36177b9aec31d8bf20c00de23f5423ef27",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:21:32Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: CLA / cla",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 2,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4938,
+   "title": "Update prewarm: suspended-PID cdhash verification & disclaimed spawn; bench copies ad-hoc signed and cleaned up",
+   "url": "https://github.com/ardia-browser/ardia/pull/4938",
+   "author": "mantrakp04",
+   "branch": "sec/fix-245-prewarm-bench",
+   "head": "081f402f51a9a14f65b390b98a2b29e60724e4f6",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:20:34Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 11,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4925,
+   "title": "Security (app): release logs/hooks (#251), notification scoping & WebKit PiP trust (#244), unrecorded Top App closes (#3869)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4925",
+   "author": "mantrakp04",
+   "branch": "sec/fix-251-244-3869-app",
+   "head": "0579570972cbe76a3e6d8b1bbae45ed840cf99b7",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:19:14Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 2,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4932,
+   "title": "Launch isolation: refuse live-profile ARDIA_DATA_DIR and --user-data-dir overrides in every build",
+   "url": "https://github.com/ardia-browser/ardia/pull/4932",
+   "author": "mantrakp04",
+   "branch": "sec/fix-236-launch-isolation",
+   "head": "2cc1bde0f190631890e9416bcdb3595b5ebb4117",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-30T00:16:56Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done"
+   ],
+   "threads": 9,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4928,
+   "title": "Plugins: files, folders, sites, Apple Notes and app calls, routed and glass pages, behind pluginPlatformPreview",
+   "url": "https://github.com/ardia-browser/ardia/pull/4928",
+   "author": "aadesh18",
+   "branch": "t3/plugin-platform-for-notes",
+   "head": "c8bf13e3dd673b6817a43fe24d27582914d36a01",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T23:41:36Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: CLA / cla",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 9,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4930,
+   "title": "Notes: import again, and you decide conflicts",
+   "url": "https://github.com/ardia-browser/ardia/pull/4930",
+   "author": "aadesh18",
+   "branch": "t3/notes-reimport",
+   "head": "3ebb83af83923e1856855704be884fd49a624f2d",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-11-29T23:28:55Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: CLA / cla, Linked issue / linked-issue",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4455,
+   "title": "Linux: keep command bar glass translucent when typing changes its height",
+   "url": "https://github.com/ardia-browser/ardia/pull/4455",
+   "author": "Pruthvirajcodes",
+   "branch": "fix/command-bar-glass-flicker",
+   "head": "584cfbb54e81150d293762c0b1350da50cba5593",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T22:43:08Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4920,
+   "title": "Sync: stop duplicating failed apply batches and catch state serialization errors",
+   "url": "https://github.com/ardia-browser/ardia/pull/4920",
+   "author": "matheustimbo",
+   "branch": "fix/dedup-failed-apply-batches",
+   "head": "3cfe3c708bc97a243acd0f49098a828ada1adf88",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T21:12:40Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Android (no jobs ran), Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), bug-fix-only, iOS (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4921,
+   "title": "Sidebar: rapid clicks on a row's close button close each row, never rename or switch",
+   "url": "https://github.com/ardia-browser/ardia/pull/4921",
+   "author": "EhsanulHaqueSiam",
+   "branch": "fix/row-close-rapid-clicks",
+   "head": "6fe656d7429f804db479071b8d17fcd8bd13ec71",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T21:12:37Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "already-claimed"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4915,
+   "title": "Engine: Helium 0.22.5 on Chromium 158.0.8127.88",
+   "url": "https://github.com/ardia-browser/ardia/pull/4915",
+   "author": "mantrakp04",
+   "branch": "engine/helium-0.22.5",
+   "head": "668d4be59581e799cd363d863650fef08049e681",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T18:20:22Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Engine series / Series applies with zero fuzz (linux, mac)"
+   ],
+   "threads": 2,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4837,
+   "title": "Tabs: a setting puts the close button on the left, over the tab's icon",
+   "url": "https://github.com/ardia-browser/ardia/pull/4837",
+   "author": "NoorChasib",
+   "branch": "feat/tab-close-button-side",
+   "head": "7840a32f1db5f8313a08db4440af04843533791f",
+   "base": "main",
+   "draft": true,
+   "updatedAt": "2026-11-29T17:27:45Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), bug-fix-only",
+    "Draft: mark it ready for review",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4911,
+   "title": "Recover visible Mac tabs after renderer SIGTERM",
+   "url": "https://github.com/ardia-browser/ardia/pull/4911",
+   "author": "mvanhorn",
+   "branch": "fix/retry-renderer-reload",
+   "head": "0c4c1b1fb7613a97515cbbbb6bb2607ea7f68cb3",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T16:24:10Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4649,
+   "title": "Search Tabs: Recently Closed lists only the groups closed in the window's own profile",
+   "url": "https://github.com/ardia-browser/ardia/pull/4649",
+   "author": "iamshadmantaqi",
+   "branch": "fix/search-tabs-own-profile-groups",
+   "head": "a48ccd54c1b22e7698c6876143801049cba52887",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T16:02:00Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4534,
+   "title": "Move to Pinned: a whole selected folder moves as a folder, and back",
+   "url": "https://github.com/ardia-browser/ardia/pull/4534",
+   "author": "Kaloyanes",
+   "branch": "fix/4530-pin-folder-shortcut",
+   "head": "c9ffc229a5f5b072a9d11a8c4e2fec93571e0651",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T16:01:51Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 2,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4589,
+   "title": "Linux: theme colour sliders drag all the way, so black can be picked",
+   "url": "https://github.com/ardia-browser/ardia/pull/4589",
+   "author": "Neel2107",
+   "branch": "t3/4549-theme-black",
+   "head": "4e0bacfcf07abd0449713e8505e522f7b358a3fa",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T16:01:38Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linux / checks (UI)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4748,
+   "title": "Closing a shared window keeps a folder that also held a blank tab",
+   "url": "https://github.com/ardia-browser/ardia/pull/4748",
+   "author": "Arav-Arun",
+   "branch": "fix/shared-close-folder",
+   "head": "7ff91617ef04237684721425cbab1f10145f3522",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T16:01:29Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Failed: Linux / checks (UI)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4835,
+   "title": "Picture in Picture: Minimise keeps the video playing, Close pauses it",
+   "url": "https://github.com/ardia-browser/ardia/pull/4835",
+   "author": "TechSupportz",
+   "branch": "pip-minimize-button",
+   "head": "589a044710bff7efaf2ecf525d3bbc68b7009e56",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T16:01:25Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 1,
+   "mergeable": "CONFLICTING",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4870,
+   "title": "Make Auto-hide tabs follow the active window",
+   "url": "https://github.com/ardia-browser/ardia/pull/4870",
+   "author": "araeyn",
+   "branch": "fix/auto-hide-tabs-follow-active",
+   "head": "866623aed77d3096a4efd51e068b893362499fcd",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T16:01:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted",
+    "needs-rebase"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4509,
+   "title": "Linux: an AppImage hand-off or quit no longer leaves two crashpad core dumps (#4420)",
+   "url": "https://github.com/ardia-browser/ardia/pull/4509",
+   "author": "GGD",
+   "branch": "fix/appimage-crashpad-sigbus",
+   "head": "f673f4f226b23cc1879578b0bfc1baca182a5043",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T13:53:47Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 1563,
+   "title": "Sidebar and tab strip: only the shown space and the ones beside it keep their rows",
+   "url": "https://github.com/ardia-browser/ardia/pull/1563",
+   "author": "Jonathan-Asher",
+   "branch": "fix/hidden-space-sidebars",
+   "head": "999312e95a8349f5f1cbe9e8218f9c79abda4ef8",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T13:28:06Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "vouch:unvouched",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2038,
+   "title": "Linux acceptance: the first DevTools connection waits for a busy browser",
+   "url": "https://github.com/ardia-browser/ardia/pull/2038",
+   "author": "mckamyk",
+   "branch": "linux-fix-1966-first-devtools-connect",
+   "head": "b96d86d92547e420e48cf9e3d7ae98bd7a684f7d",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T13:28:00Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2438,
+   "title": "Linux: Redo Setup opens in the focused browser window",
+   "url": "https://github.com/ardia-browser/ardia/pull/2438",
+   "author": "YashasVM",
+   "branch": "fix/linux-redo-setup-2165",
+   "head": "5e388de497642f829e84d2661752c7c5d6c52b43",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T13:27:46Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "over-limit",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2615,
+   "title": "Web push: Use Google services for push messaging, an opt-in setting",
+   "url": "https://github.com/ardia-browser/ardia/pull/2615",
+   "author": "jonnyasmar",
+   "branch": "pr/push-messaging",
+   "head": "5439929e4f03936d23a0575578694198e445993b",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T13:27:38Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 2794,
+   "title": "Address bar in the sidebar: each page shows its profile's name above its tabs",
+   "url": "https://github.com/ardia-browser/ardia/pull/2794",
+   "author": "Jonathan-Asher",
+   "branch": "feat/profile-name-above-tabs",
+   "head": "427a95b362d876db7f54151d7f848104d15e0564",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T13:27:27Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: CLA / cla, Checks (no jobs ran), Linux (no jobs ran), Windows (no jobs ran), Windows engine inputs (no jobs ran), bug-fix-only",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:unvouched",
+    "not-a-bug-fix",
+    "needs-rebase",
+    "stale"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4866,
+   "title": "Keep sidebar resize cursor out of onboarding",
+   "url": "https://github.com/ardia-browser/ardia/pull/4866",
+   "author": "araeyn",
+   "branch": "fix/onboarding-resize-cursor",
+   "head": "4cd7378dfc8d66402a0f23a2c0a19199843331b1",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T11:05:51Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4855,
+   "title": "Anchor Site Controls popover motion to its button",
+   "url": "https://github.com/ardia-browser/ardia/pull/4855",
+   "author": "araeyn",
+   "branch": "fix/site-controls-popover-origin",
+   "head": "12e5fcc2c218fe4cc3de872c57aaaf20821eb490",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T11:05:43Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4848,
+   "title": "Keep onboarding app icon choices in the card",
+   "url": "https://github.com/ardia-browser/ardia/pull/4848",
+   "author": "araeyn",
+   "branch": "fix/onboarding-icon-overflow",
+   "head": "02e4ed0af502b7dde8155f2aa7f11984371bf9aa",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T11:05:39Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4846,
+   "title": "Match the sidebar address popup radius",
+   "url": "https://github.com/ardia-browser/ardia/pull/4846",
+   "author": "araeyn",
+   "branch": "fix/sidebar-popup-radius",
+   "head": "47aa8b21042b710dc912337a45729e1f4553e837",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T11:04:11Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4416,
+   "title": "Tabs: closing a tab opened from a Top App goes back to it with Top Apps kept running",
+   "url": "https://github.com/ardia-browser/ardia/pull/4416",
+   "author": "Kezlo98",
+   "branch": "fix/4266-close-returns-to-top-app",
+   "head": "68be693374e529bdb82926f6a0389dda14056f6c",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T11:03:17Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "An unvouched author's PR lands only by a maintainer's hand",
+    "Failed: Checks (no jobs ran), Conventions (no jobs ran), Linux (no jobs ran), Windows (no jobs ran)",
+    "Conventions hasn't started on this head (a fork's workflows wait for a maintainer's approval)",
+    "Linked issue hasn't checked this head yet",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:unvouched"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4857,
+   "title": "Center the profile name in horizontal tabs",
+   "url": "https://github.com/ardia-browser/ardia/pull/4857",
+   "author": "araeyn",
+   "branch": "fix/horizontal-profile-chip-centering",
+   "head": "3269f6b83878a10011d114d8043c001b7c32d85b",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T11:03:16Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "ready",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  },
+  {
+   "number": 4876,
+   "title": "Allow dragging inactive tile-folder members to unpin",
+   "url": "https://github.com/ardia-browser/ardia/pull/4876",
+   "author": "araeyn",
+   "branch": "fix/inactive-folder-member-unpin",
+   "head": "34d789632c4b7274b880c6a11e55a74a452853b7",
+   "base": "main",
+   "draft": false,
+   "updatedAt": "2026-11-29T10:23:57Z",
+   "gate": "failure",
+   "gateReasons": [
+    "Not in the merge queue: its author adds the `land` label (`scripts/agent/land <pr>`) once it's done",
+    "Greptile hasn't reviewed this head (add `greptile-waived` to land without it)"
+   ],
+   "threads": 0,
+   "mergeable": "UNKNOWN",
+   "autoMerge": false,
+   "labels": [
+    "incomplete",
+    "vouch:trusted"
+   ],
+   "stalled": []
+  }
+ ],
+ "actions": [
+  {
+   "number": 6026,
+   "action": "stalled"
+  },
+  {
+   "number": 5740,
+   "action": "stalled"
+  },
+  {
+   "number": 5724,
+   "action": "stalled"
+  },
+  {
+   "number": 5729,
+   "action": "stalled"
+  }
+ ],
+ "state": {
+  "stalled": {
+   "5724": {
+    "key": "77aef3afa514",
+    "commentId": 7338375748
+   },
+   "5729": {
+    "key": "77aef3afa514",
+    "commentId": 7338376424
+   },
+   "5740": {
+    "key": "77aef3afa514",
+    "commentId": 7338375082
+   },
+   "6026": {
+    "key": "77aef3afa514",
+    "commentId": 7338374470
+   }
+  },
+  "jsonTried": {},
+  "examinedRuns": []
+ }
+}
