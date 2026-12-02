@@ -1122,7 +1122,7 @@ impl crate::coordinator::AppCoordinator {
             source,
             live,
             Some(Arc::clone(&self.store)),
-            crate::notifications::system(self.config.background),
+            crate::notifications::system(self.config.background, None),
         );
         let weak = self.weak();
         hub.subscribe(Arc::new(move || {
